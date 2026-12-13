@@ -9,6 +9,7 @@ import java.lang.reflect.Field;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
+import com.skript.chatwaypoint.client.ChatRewriter;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -549,8 +550,8 @@ extends Screen {
     }
 
     private MutableComponent buildPreviewText() {
-        ChatFormatting f = ChatFormatting.getByName((String)this.working.highlightColor);
-        if (f == null || f.getColor() == null) {
+        ChatFormatting f = ChatRewriter.parseColor(this.working.highlightColor);
+        if (f == null || f.ordinal() > ChatFormatting.WHITE.ordinal()) {
             f = ChatFormatting.AQUA;
         }
         MutableComponent coords = Component.literal((String)"100, 64, -200").withStyle(f);

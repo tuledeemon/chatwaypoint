@@ -63,7 +63,7 @@ public final class ChatRewriter {
         return s;
     }
 
-    private static ChatFormatting parseColor(String name) {
+    public static ChatFormatting parseColor(String name) {
         if (name == null || name.isEmpty()) {
             return null;
         }

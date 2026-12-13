@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "chatwaypoint",
-	"version": "2.0.2",
+	"version": "2.0.3",
 	"name": "Chat Waypoint",
 	"description": "Detects coordinates in chat, makes them clickable, and adds them to Xaero's Minimap as temporary waypoints that auto-delete on arrival. Highly configurable.",
 	"authors": [
