@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "chatwaypoint",
+	"version": "2.0.2",
+	"name": "Chat Waypoint",
+	"description": "Detects coordinates in chat, makes them clickable, and adds them to Xaero's Minimap as temporary waypoints that auto-delete on arrival. Highly configurable.",
+	"authors": [
+		"_Umut"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/chatwaypoint/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.skript.chatwaypoint.client.ChatWaypointClient"
+		],
+		"modmenu": [
+			"com.skript.chatwaypoint.client.modmenu.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "chatwaypoint.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"xaerominimap": "*"
+	},
+	"recommends": {
+		"xaeroworldmap": "*"
+	}
+}
