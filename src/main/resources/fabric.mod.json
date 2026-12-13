@@ -8,7 +8,7 @@
 		"_Umut"
 	],
 	"contact": {},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/chatwaypoint/icon.png",
 	"environment": "client",
 	"entrypoints": {
